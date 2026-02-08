@@ -3,7 +3,7 @@
   <a href="https://prakharsinghal.vercel.app/" target="_blank">prakharsinghal.vercel.app</a>
 </h2>
 <div align="center">
-  <img alt="Demo" src=/>
+  <img alt="Demo" src="./Images/readme-img1.png"/>
 </div>
 
 <br/>
